@@ -14,7 +14,7 @@ Python 3 exercises I completed in an Introduction to Programming course, using V
 | 8	while-loop.py, for-loop.py	| A number guessing game and counting with range() |
 | 9. composite-data.py  | reads vehicle records from car_fleet.csv, stores each one as a dictionary, collects them in a list and prints the inventory.
 
-How to Run
+## How to Run CSV file
 
 You need Python 3. No extra packages are required.
 
@@ -23,7 +23,7 @@ python3 composite-data.py
 
 Run it from the repository folder so the script can find car_fleet.csv.
 
-What I Learned
+## What I Learned
 Choosing the right data type for the job
 Controlling program flow with conditionals and loops
 Reading data from files with the csv module
