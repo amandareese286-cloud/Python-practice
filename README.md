@@ -12,9 +12,7 @@ Python 3 exercises I completed in an Introduction to Programming course, using V
 | 6	composite-data.py	| Reading a CSV into a list of dictionaries |
 | 7	conditionals.py |	if, elif and else |
 | 8	while-loop.py, for-loop.py	| A number guessing game and counting with range() |
-Highlight: Car Inventory
-
-composite-data.py reads vehicle records from car_fleet.csv, stores each one as a dictionary, collects them in a list and prints the inventory.
+| 9. composite-data.py  | reads vehicle records from car_fleet.csv, stores each one as a dictionary, collects them in a list and prints the inventory.
 
 How to Run
 
