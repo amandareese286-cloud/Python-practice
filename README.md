@@ -1,4 +1,4 @@
-# Python-fundamentals
+# Python Fundamentals
 Python 3 exercises I completed in an Introduction to Programming course, using VS Code and the Linux terminal in an AWS lab environment.
 
 ## Labs
